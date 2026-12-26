@@ -49,6 +49,6 @@ Todas as medidas estão em [`docs/medidas.md`](docs/medidas.md).
 
 ## Autoria
 
-Painel montado por Pedro Henrique Barbosa no Power BI. A base fictícia, as medidas e os fundos visuais foram feitos com a ajuda do Claude, da Anthropic.
+Painel montado por Pedro Henrique Barbosa no Power BI. Os fundos visuais foram feitos com a ajuda do Claude, da Anthropic.
 
 [Portfólio](https://phfbr.github.io/#p-rh) · [LinkedIn](https://www.linkedin.com/in/phfbr/)
